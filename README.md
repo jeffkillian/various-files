@@ -69,3 +69,7 @@ settings.json:
     }
 }
 ```
+
+## New Mac setup
+
+[new-mac-setup-prompt.md](new-mac-setup-prompt.md) - a prompt to paste into Claude Code on a new Mac that sets everything up the way I like it.
