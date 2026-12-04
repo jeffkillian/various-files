@@ -23,6 +23,8 @@ This is a repo of various files and programs I use to help make my life easier
 
 Slack theme: `#04071A,#434f61,#437AAB,#FFFFFF,#434f61,#f4f5f7,#44DB5E,#DB2AA0,#434f61,#f4f5f7`
 
+Updated colors 2026: `#EAEAEA,#B5B5BA,#178F65,#E4A2B6`
+
 ## Alfred Workflows
 
 Stored in `AlfredWorkflows/` folder:
