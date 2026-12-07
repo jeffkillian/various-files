@@ -1,12 +1,13 @@
 {
-    "description": "Hold F + J/L to snap window left/right (Rectangle)",
+    "description": "Caps Lock + F, then J/L to snap window left/right (Rectangle)",
     "manipulators": [
         {
+            "type": "basic",
             "from": {
                 "key_code": "f",
                 "modifiers": {
-                    "optional": [
-                        "any"
+                    "mandatory": [
+                        "left_control"
                     ]
                 }
             },
@@ -25,24 +26,24 @@
                         "value": 0
                     }
                 }
-            ],
-            "to_if_alone": [
-                {
-                    "key_code": "f"
-                }
-            ],
-            "type": "basic"
+            ]
         },
         {
+            "type": "basic",
             "conditions": [
                 {
-                    "name": "f_layer",
                     "type": "variable_if",
+                    "name": "f_layer",
                     "value": 1
                 }
             ],
             "from": {
-                "key_code": "j"
+                "key_code": "j",
+                "modifiers": {
+                    "mandatory": [
+                        "left_control"
+                    ]
+                }
             },
             "to": [
                 {
@@ -52,19 +53,24 @@
                         "left_command"
                     ]
                 }
-            ],
-            "type": "basic"
+            ]
         },
         {
+            "type": "basic",
             "conditions": [
                 {
-                    "name": "f_layer",
                     "type": "variable_if",
+                    "name": "f_layer",
                     "value": 1
                 }
             ],
             "from": {
-                "key_code": "l"
+                "key_code": "l",
+                "modifiers": {
+                    "mandatory": [
+                        "left_control"
+                    ]
+                }
             },
             "to": [
                 {
@@ -74,8 +80,7 @@
                         "left_command"
                     ]
                 }
-            ],
-            "type": "basic"
+            ]
         }
     ]
 }
