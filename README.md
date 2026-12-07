@@ -131,3 +131,7 @@ Reflex makes play/pause, next and previous always control Spotify or iTunes, nev
 ## New Mac setup
 
 [new-mac-setup-prompt.md](new-mac-setup-prompt.md) - a prompt to paste into Claude Code on a new Mac that sets everything up the way I like it.
+
+## Stream Deck
+
+See [StreamDeck-migration.md](StreamDeck-migration.md) for moving my Stream Deck plugin and profiles to a new computer.
