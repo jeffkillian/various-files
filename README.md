@@ -30,6 +30,7 @@ Updated colors 2026: `#EAEAEA,#B5B5BA,#178F65,#E4A2B6`
 Stored in `AlfredWorkflows/` folder:
 - Connect to Logi (requires `blueutil` install)
 - Open tab in new window
+- Browser Tabs (hotkey changed to Control + ')
 
 Other workflows I like:
 - 2fa-read code
@@ -69,6 +70,63 @@ settings.json:
     }
 }
 ```
+
+## Hotkeys
+
+Everything I have mapped, in plain English. "Caps" means the Caps Lock key.
+
+### Caps Lock (Karabiner-Elements)
+Caps Lock is never used as Caps Lock. Karabiner turns it into two keys:
+
+| I do this | I get |
+|---|---|
+| Tap Caps | Escape |
+| Hold Caps | Control |
+| Hold Caps + I | Page Up |
+| Hold Caps + K | Page Down |
+
+Because holding Caps is just Control, "Caps + something" works as Control + something anywhere, including in Alfred hotkeys. Alfred can't record Caps Lock itself, so I set those hotkeys as Control + key.
+
+### Arrow keys on the home row (Karabiner "Simple Vi Mode v3 (IJKL)")
+Hold **S**, then use the I J K L keys as arrows:
+
+| Hold S, then press | I get |
+|---|---|
+| I | Up arrow |
+| K | Down arrow |
+| J | Left arrow |
+| L | Right arrow |
+
+Other keys (such as B) have extra vi-style jumps in the same rule. The full list is in `simple-vi-mode-v3-ijkl-remap`.
+
+### Alfred
+| Hotkey | What it does |
+|---|---|
+| ⌘ Space | Open Alfred (replaces Spotlight, whose shortcut is turned off) |
+| Caps + ' (Control + ') | Browser Tabs: search every open tab in Chrome, Arc, Brave, Safari, etc. |
+| Caps + T (Control + T) | Open tab in new window |
+| Type `Toggle Logi Bluetooth Connection` | Connect to Logi (needs `blueutil`) |
+
+Tab search with only the home row: Caps + ' to open, type to filter, hold S and tap I or K to move, Return to switch tabs.
+
+### Screenshots (System Settings → Keyboard → Keyboard Shortcuts → Screenshots)
+| Shortcut | What it does |
+|---|---|
+| ⇧⌘3 | Save picture of the screen as a file |
+| ⌃⇧⌘3 | Copy picture of the screen to the clipboard |
+| ⇧⌘4 | Copy the selected area to the clipboard (no file saved) |
+| ⌃⇧⌘4 | Turned off |
+| ⇧⌘5 | Screenshot and recording options |
+
+### Gmail (turn on keyboard shortcuts in Gmail settings)
+| Keys | What it does |
+|---|---|
+| G then I | Go to inbox |
+| Q | New chat |
+| ` | Cycle tabs |
+
+### Media keys
+Reflex makes play/pause, next and previous always control Spotify or iTunes, never YouTube.
 
 ## New Mac setup
 
