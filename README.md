@@ -99,6 +99,13 @@ Hold **S**, then use the I J K L keys as arrows:
 
 Other keys (such as B) have extra vi-style jumps in the same rule. The full list is in `simple-vi-mode-v3-ijkl-remap`.
 
+### F3 opens Claude (Karabiner "F3 switches to Claude")
+| I press | I get |
+|---|---|
+| F3 | Switch to the Claude app (launches it if it isn't running) |
+
+F3 normally opens Mission Control. The rule matches both `mission_control` (Apple keyboard) and `f3` (external keyboard). In Claude, ⌘⇧Space opens Quick Entry and ⌘D starts dictation. The rule is in `f3-switch-to-claude`.
+
 ### Alfred
 | Hotkey | What it does |
 |---|---|
